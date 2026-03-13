@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gauss-Jordan Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+<h1>Gauss-Jordan Method Calculator</h1>
+
+<label>Number of Variables:</label>
+<input type="number" id="size" min="2" max="6" value="3">
+
+<button onclick="createMatrix()">Create Matrix</button>
+
+<div id="matrixContainer"></div>
+
+<button onclick="solveSystem()">Solve</button>
+
+<h2>Result</h2>
+<div id="result"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
